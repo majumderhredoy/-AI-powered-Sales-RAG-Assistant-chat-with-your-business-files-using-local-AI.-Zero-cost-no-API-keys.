@@ -1,0 +1,128 @@
+{
+  "test_session_001": [
+    {
+      "role": "user",
+      "content": "What were total sales in Q1?",
+      "timestamp": "2026-02-23T11:12:00.369782"
+    },
+    {
+      "role": "assistant",
+      "content": "Total sales in Q1 were $150,000.",
+      "timestamp": "2026-02-23T11:12:00.370759"
+    },
+    {
+      "role": "user",
+      "content": "What about Q2?",
+      "timestamp": "2026-02-23T11:12:00.371619"
+    },
+    {
+      "role": "assistant",
+      "content": "Q2 sales were $180,000.",
+      "timestamp": "2026-02-23T11:12:00.372798"
+    }
+  ],
+  "user_session_001": [
+    {
+      "role": "user",
+      "content": "give me the details of Product_Name\nBell Pepper\nVegetable Oil\nParmesan Cheese\nCarrot\nGarlic\nLemon\nCoconut Sugar\nAnchovies\nCheese",
+      "timestamp": "2026-02-23T15:54:41.599244"
+    },
+    {
+      "role": "assistant",
+      "content": "It seems like you want to know the details of a specific product, but you didn't specify which one. You can ask for the details of any of the products listed:\n\n* Bell Pepper\n* Vegetable Oil\n* Parmesan Cheese\n* Carrot\n* Garlic\n* Lemon\n* Coconut Sugar\n* Anchovies\n* Cheese\n\nPlease let me know which product you're interested in, and I'll be happy to provide more information.",
+      "timestamp": "2026-02-23T15:56:09.530455"
+    },
+    {
+      "role": "user",
+      "content": "carrot",
+      "timestamp": "2026-02-23T15:58:40.832687"
+    },
+    {
+      "role": "assistant",
+      "content": "Here is the relevant information from Grocery_Inventory new v1.csv:\n\nCarrot:\n$0.00\n53\n69\n034%\n\nIt appears that there is no price or sales data available for Carrots in the provided CSV file. If you'd like to know more about a different product, feel free to ask!",
+      "timestamp": "2026-02-23T15:59:56.537560"
+    },
+    {
+      "role": "user",
+      "content": "I want all info of Tuna",
+      "timestamp": "2026-02-23T16:21:17.340427"
+    },
+    {
+      "role": "assistant",
+      "content": "I don't have enough data to answer this. The provided context only includes information about Garlic Fruits (not Tuna), and there is no mention of Tuna in the conversation history or the CSV file. If you'd like to know more about a different product, feel free to ask!",
+      "timestamp": "2026-02-23T16:22:29.319610"
+    },
+    {
+      "role": "user",
+      "content": "Lemon",
+      "timestamp": "2026-02-23T16:24:10.564305"
+    },
+    {
+      "role": "assistant",
+      "content": "I don't have enough data to answer this. The provided context only includes information about Garlic Fruits and Carrots in the Grocery_Inventory new v1.csv file, but there is no mention of Lemons. If you'd like to know more about a different product, feel free to ask!",
+      "timestamp": "2026-02-23T16:25:20.657660"
+    },
+    {
+      "role": "user",
+      "content": "Cheese",
+      "timestamp": "2026-02-23T16:27:51.602048"
+    },
+    {
+      "role": "assistant",
+      "content": "I don't have enough data to provide information on the specific type of cheese mentioned in the context. However, I can tell you that according to the Grocery_Inventory new v1.csv file, there is a product listed as \"Dairy\" which could potentially include various types of cheese. If you'd like more information on this or any other product, feel free to ask!",
+      "timestamp": "2026-02-23T16:29:02.141184"
+    }
+  ],
+  "dashboard_session": [
+    {
+      "role": "user",
+      "content": "top 5 products by sales amount",
+      "timestamp": "2026-02-23T15:27:00.465870"
+    },
+    {
+      "role": "assistant",
+      "content": "📊 From Grocery_Inventory new v1.csv:\nTop 5 by Stock_Quantity:\n  1. Chocolate Biscuit: 100.00\n  2. Olive Oil: 100.00\n  3. Peas: 100.00\n  4. Sesame Oil: 100.00\n  5. Tomato: 100.00\nTop 5 by Reorder_Quantity:\n  1. Avocado Oil: 100.00\n  2. Grapes: 100.00\n  3. Chocolate Biscuit: 100.00\n  4. Grapes: 100.00\n  5. Sushi Rice: 100.00\nTop 5 by Sales_Volume:\n  1. Jasmine Rice: 100.00\n  2. Sourdough Bread: 100.00\n  3. Egg (Quail): 100.00\n  4. White Sugar: 100.00\n  5. Watermelon: 100.00\nTop 5 by Inventory_Turnover_Rate:\n  1. Egg (Turkey): 100.00\n  2. Wild Rice: 100.00\n  3. Tilapia: 100.00\n  4. Bell Pepper: 100.00\n  5. Butter Biscuit: 100.00",
+      "timestamp": "2026-02-23T15:27:01.174506"
+    },
+    {
+      "role": "user",
+      "content": "sales breakdown by region",
+      "timestamp": "2026-02-23T15:27:44.829102"
+    },
+    {
+      "role": "assistant",
+      "content": "📊 From Grocery_Inventory new v1.csv:\nStock_Quantity by Product_Name:\n  Bread Flour: 1,120.00\n  Cauliflower: 909.00\n  Bell Pepper: 867.00\n  Arabica Coffee: 854.00\n  Grapes: 820.00\n  Anchovies: 816.00\n  Haddock: 799.00\n  Pomegranate: 766.00\n  Egg (Goose): 748.00\n  Orange: 735.00\nStock_Quantity by Catagory:\n  Fruits & Vegetables: 18,489.00\n  Dairy: 10,534.00\n  Grains & Pulses: 8,240.00\n  Seafood: 5,601.00\n  Bakery: 4,175.00\n  Oils & Fats: 4,123.00\n  Beverages: 3,822.00\nStock_Quantity by Supplier_Name:\n  Katz: 701.00\n  Twitterwire: 538.00\n  Meevee: 513.00\n  Quatz: 460.00\n  Feedfire: 439.00\n  Quinu: 398.00\n  Mybuzz: 397.00\n  Devshare: 374.00\n  Bubblemix: 363.00\n  Photobug: 357.00\nStock_Quantity by Warehouse_Location:\n  9 Cardinal Alley: 100.00\n  8626 Chinook Parkway: 100.00\n  77 Brown Circle: 100.00\n  7561 5th Terrace: 100.00\n  674 Ryan Alley: 100.00\n  6 John Wall Plaza: 100.00\n  1700 Briar Crest Parkway: 100.00\n  498 Delladonna Drive: 100.00\n  56 Esker Park: 100.00\n  4029 Lotheville Pass: 100.00\nStock_Quantity by Status:\n  Active: 18,689.00\n  Discontinued: 18,229.00\n  Backordered: 18,135.00\nStock_Quantity by Product_ID:\n  27-681-5588: 100.00\n  42-141-5718: 100.00\n  27-216-9671: 100.00\n  57-613-5779: 100.00\n  88-977-0175: 100.00\n  49-199-6836: 100.00\n  01-703-8441: 100.00\n  08-637-9335: 100.00\n  13-980-8804: 100.00\n  54-830-6971: 100.00\nStock_Quantity by Supplier_ID:\n  99-178-0951: 100.00\n  94-006-6480: 100.00\n  89-959-2254: 100.00\n  91-216-7668: 100.00\n  81-999-7392: 100.00\n  91-492-8216: 100.00\n  58-087-3463: 100.00\n  67-662-3444: 100.00\n  40-773-7065: 100.00\n  20-608-1290: 100.00\nStock_Quantity by Date_Received:\n  11/5/2024: 622.00\n  4/5/2024: 508.00\n  8/18/2024: 457.00\n  1/4/2025: 428.00\n  7/6/2024: 404.00\n  3/18/2024: 403.00\n  2/19/2025: 384.00\n  10/29/2024: 377.00\n  1/26/2025: 369.00\n  10/22/2024: 357.00\nStock_Quantity by Last_Order_Date:\n  10/2/2024: 499.00\n  3/6/2024: 484.00\n  5/16/2024: 444.00\n  2/3/2025: 432.00\n  1/16/2025: 424.00\n  12/21/2024: 424.00\n  8/26/2024: 412.00\n  12/28/2024: 411.00\n  10/25/2024: 376.00\n  1/1/2025: 375.00\nStock_Quantity by Expiration_Date:\n  9/17/2024: 609.00\n  1/20/2025: 443.00\n  9/19/2024: 437.00\n  8/14/2024: 429.00\n  5/30/2024: 423.00\n  2/2/2025: 423.00\n  12/19/2024: 420.00\n  8/24/2024: 412.00\n  12/10/2024: 394.00\n  1/28/2025: 386.00\nStock_Quantity by Unit_Price:\n  $2.50: 5,607.00\n  $4.00: 3,791.00\n  $5.00: 3,380.00\n  $2.00: 2,977.00\n  $6.00: 2,956.00\n  $3.00: 2,864.00\n  $4.50: 2,278.00\n  $1.50: 2,119.00\n  $10.00: 2,100.00\n  $7.00: 1,985.00\nStock_Quantity by percentage:\n  073%: 807.00\n  026%: 698.00\n  054%: 683.00\n  048%: 626.00\n  089%: 622.00\n  080%: 612.00\n  062%: 569.00\n  017%: 566.00\n  022%: 546.00\n  005%: 513.00",
+      "timestamp": "2026-02-23T15:27:44.891743"
+    },
+    {
+      "role": "user",
+      "content": "sales breakdown by region",
+      "timestamp": "2026-02-23T15:27:44.900515"
+    },
+    {
+      "role": "assistant",
+      "content": "📊 From Grocery_Inventory new v1.csv:\nStock_Quantity by Product_Name:\n  Bread Flour: 1,120.00\n  Cauliflower: 909.00\n  Bell Pepper: 867.00\n  Arabica Coffee: 854.00\n  Grapes: 820.00\n  Anchovies: 816.00\n  Haddock: 799.00\n  Pomegranate: 766.00\n  Egg (Goose): 748.00\n  Orange: 735.00\nStock_Quantity by Catagory:\n  Fruits & Vegetables: 18,489.00\n  Dairy: 10,534.00\n  Grains & Pulses: 8,240.00\n  Seafood: 5,601.00\n  Bakery: 4,175.00\n  Oils & Fats: 4,123.00\n  Beverages: 3,822.00\nStock_Quantity by Supplier_Name:\n  Katz: 701.00\n  Twitterwire: 538.00\n  Meevee: 513.00\n  Quatz: 460.00\n  Feedfire: 439.00\n  Quinu: 398.00\n  Mybuzz: 397.00\n  Devshare: 374.00\n  Bubblemix: 363.00\n  Photobug: 357.00\nStock_Quantity by Warehouse_Location:\n  9 Cardinal Alley: 100.00\n  8626 Chinook Parkway: 100.00\n  77 Brown Circle: 100.00\n  7561 5th Terrace: 100.00\n  674 Ryan Alley: 100.00\n  6 John Wall Plaza: 100.00\n  1700 Briar Crest Parkway: 100.00\n  498 Delladonna Drive: 100.00\n  56 Esker Park: 100.00\n  4029 Lotheville Pass: 100.00\nStock_Quantity by Status:\n  Active: 18,689.00\n  Discontinued: 18,229.00\n  Backordered: 18,135.00\nStock_Quantity by Product_ID:\n  27-681-5588: 100.00\n  42-141-5718: 100.00\n  27-216-9671: 100.00\n  57-613-5779: 100.00\n  88-977-0175: 100.00\n  49-199-6836: 100.00\n  01-703-8441: 100.00\n  08-637-9335: 100.00\n  13-980-8804: 100.00\n  54-830-6971: 100.00\nStock_Quantity by Supplier_ID:\n  99-178-0951: 100.00\n  94-006-6480: 100.00\n  89-959-2254: 100.00\n  91-216-7668: 100.00\n  81-999-7392: 100.00\n  91-492-8216: 100.00\n  58-087-3463: 100.00\n  67-662-3444: 100.00\n  40-773-7065: 100.00\n  20-608-1290: 100.00\nStock_Quantity by Date_Received:\n  11/5/2024: 622.00\n  4/5/2024: 508.00\n  8/18/2024: 457.00\n  1/4/2025: 428.00\n  7/6/2024: 404.00\n  3/18/2024: 403.00\n  2/19/2025: 384.00\n  10/29/2024: 377.00\n  1/26/2025: 369.00\n  10/22/2024: 357.00\nStock_Quantity by Last_Order_Date:\n  10/2/2024: 499.00\n  3/6/2024: 484.00\n  5/16/2024: 444.00\n  2/3/2025: 432.00\n  1/16/2025: 424.00\n  12/21/2024: 424.00\n  8/26/2024: 412.00\n  12/28/2024: 411.00\n  10/25/2024: 376.00\n  1/1/2025: 375.00\nStock_Quantity by Expiration_Date:\n  9/17/2024: 609.00\n  1/20/2025: 443.00\n  9/19/2024: 437.00\n  8/14/2024: 429.00\n  5/30/2024: 423.00\n  2/2/2025: 423.00\n  12/19/2024: 420.00\n  8/24/2024: 412.00\n  12/10/2024: 394.00\n  1/28/2025: 386.00\nStock_Quantity by Unit_Price:\n  $2.50: 5,607.00\n  $4.00: 3,791.00\n  $5.00: 3,380.00\n  $2.00: 2,977.00\n  $6.00: 2,956.00\n  $3.00: 2,864.00\n  $4.50: 2,278.00\n  $1.50: 2,119.00\n  $10.00: 2,100.00\n  $7.00: 1,985.00\nStock_Quantity by percentage:\n  073%: 807.00\n  026%: 698.00\n  054%: 683.00\n  048%: 626.00\n  089%: 622.00\n  080%: 612.00\n  062%: 569.00\n  017%: 566.00\n  022%: 546.00\n  005%: 513.00",
+      "timestamp": "2026-02-23T15:27:44.978380"
+    },
+    {
+      "role": "user",
+      "content": "top 5 products by sales amount",
+      "timestamp": "2026-02-23T15:27:44.985478"
+    },
+    {
+      "role": "assistant",
+      "content": "📊 From Grocery_Inventory new v1.csv:\nTop 5 by Stock_Quantity:\n  1. Chocolate Biscuit: 100.00\n  2. Olive Oil: 100.00\n  3. Peas: 100.00\n  4. Sesame Oil: 100.00\n  5. Tomato: 100.00\nTop 5 by Reorder_Quantity:\n  1. Avocado Oil: 100.00\n  2. Grapes: 100.00\n  3. Chocolate Biscuit: 100.00\n  4. Grapes: 100.00\n  5. Sushi Rice: 100.00\nTop 5 by Sales_Volume:\n  1. Jasmine Rice: 100.00\n  2. Sourdough Bread: 100.00\n  3. Egg (Quail): 100.00\n  4. White Sugar: 100.00\n  5. Watermelon: 100.00\nTop 5 by Inventory_Turnover_Rate:\n  1. Egg (Turkey): 100.00\n  2. Wild Rice: 100.00\n  3. Tilapia: 100.00\n  4. Bell Pepper: 100.00\n  5. Butter Biscuit: 100.00",
+      "timestamp": "2026-02-23T15:27:45.024949"
+    },
+    {
+      "role": "user",
+      "content": "top 5 products by sales amount",
+      "timestamp": "2026-02-23T15:27:45.032187"
+    },
+    {
+      "role": "assistant",
+      "content": "📊 From Grocery_Inventory new v1.csv:\nTop 5 by Stock_Quantity:\n  1. Chocolate Biscuit: 100.00\n  2. Olive Oil: 100.00\n  3. Peas: 100.00\n  4. Sesame Oil: 100.00\n  5. Tomato: 100.00\nTop 5 by Reorder_Quantity:\n  1. Avocado Oil: 100.00\n  2. Grapes: 100.00\n  3. Chocolate Biscuit: 100.00\n  4. Grapes: 100.00\n  5. Sushi Rice: 100.00\nTop 5 by Sales_Volume:\n  1. Jasmine Rice: 100.00\n  2. Sourdough Bread: 100.00\n  3. Egg (Quail): 100.00\n  4. White Sugar: 100.00\n  5. Watermelon: 100.00\nTop 5 by Inventory_Turnover_Rate:\n  1. Egg (Turkey): 100.00\n  2. Wild Rice: 100.00\n  3. Tilapia: 100.00\n  4. Bell Pepper: 100.00\n  5. Butter Biscuit: 100.00",
+      "timestamp": "2026-02-23T15:27:45.343363"
+    }
+  ]
+}

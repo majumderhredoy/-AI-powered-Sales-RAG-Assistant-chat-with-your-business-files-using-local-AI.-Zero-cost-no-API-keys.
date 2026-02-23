@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Data & Models
+data/chroma_db/
+*.db
+
+# Logs
+logs/
+
+# Node
+node_modules/
+dist/
+
+# VS Code
+.vscode/
